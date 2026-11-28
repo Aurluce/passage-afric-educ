@@ -4,11 +4,20 @@
 
 # Passage — Afric'Éduc
 
+
+
+## Vidéos
+
+- **Démonstration technique (7 min)** : https://youtu.be/hJqS1Tuxc1o
+- **Capsule de communication (60-90 s)** : *(à compléter)*
+
+
 Suivi des passages d'élèves par badge, en conditions de réseau dégradé, avec synthèse assistée par IA.
 
 ## Sommaire
 
 - [Passage — Afric'Éduc](#passage--africéduc)
+  - [Vidéos](#vidéos)
   - [Sommaire](#sommaire)
   - [Stack technique](#stack-technique)
   - [Installation](#installation)
